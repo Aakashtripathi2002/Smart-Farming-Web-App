@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "nameHindi": "गेहूं",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Clay", "Black"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 120 kg Nitrogen per hectare",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply urea in 2-3 splits for better efficiency"
+    ],
+    "expectedYield": "40-50 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1627842822558-c1f15aef9838?w=800",
+    "description": "Wheat is India's second most important staple crop. It thrives in cool climate during growth and warm climate during ripening."
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "nameHindi": "धान",
+    "season": "Monsoon Season",
+    "soilType": ["Clay", "Loamy", "Alluvial"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare in splits",
+      "Use 50 kg Phosphorus per hectare at planting",
+      "Add 50 kg Potassium per hectare",
+      "Apply zinc sulfate to prevent deficiency"
+    ],
+    "expectedYield": "50-60 quintals per hectare",
+    "duration": "120-140 days",
+    "image": "https://images.unsplash.com/photo-1655903724829-37b3cd3d4ab9?w=800",
+    "description": "Rice is India's primary staple food crop. It requires high water availability and warm humid climate."
+  },
+  {
+    "id": "maize",
+    "name": "Maize",
+    "nameHindi": "मक्का",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 120 kg Nitrogen per hectare",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply zinc fertilizer for better growth"
+    ],
+    "expectedYield": "60-80 quintals per hectare",
+    "duration": "90-110 days",
+    "image": "https://images.unsplash.com/photo-1649251037465-72c9d378acb6?w=800",
+    "description": "Maize is a versatile crop used for food, feed, and industrial purposes. It grows well in warm climate."
+  },
+  {
+    "id": "soybean",
+    "name": "Soybean",
+    "nameHindi": "सोयाबीन",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Black", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 20-30 kg Nitrogen per hectare",
+      "Use 60-80 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Inoculate seeds with Rhizobium culture"
+    ],
+    "expectedYield": "25-30 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1719846923269-6fdf75444cb8?w=800",
+    "description": "Soybean is a protein-rich oilseed crop that fixes atmospheric nitrogen, enriching soil fertility."
+  },
+  {
+    "id": "cotton",
+    "name": "Cotton",
+    "nameHindi": "कपास",
+    "season": "Monsoon Season",
+    "soilType": ["Black", "Alluvial", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 150 kg Nitrogen per hectare in splits",
+      "Use 75 kg Phosphorus per hectare",
+      "Add 75 kg Potassium per hectare",
+      "Spray micronutrients during flowering"
+    ],
+    "expectedYield": "25-30 quintals per hectare",
+    "duration": "180-210 days",
+    "image": "https://images.unsplash.com/photo-1761069183787-0272d2739ae6?w=800",
+    "description": "Cotton is a major cash crop and fiber source. It thrives in black cotton soil with moderate rainfall."
+  },
+  {
+    "id": "sugarcane",
+    "name": "Sugarcane",
+    "nameHindi": "गन्ना",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Clay", "Alluvial"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 250 kg Nitrogen per hectare in splits",
+      "Use 100 kg Phosphorus per hectare",
+      "Add 100 kg Potassium per hectare",
+      "Apply fertilizers in 4-5 splits throughout growth"
+    ],
+    "expectedYield": "700-900 quintals per hectare",
+    "duration": "10-12 months",
+    "image": "https://images.unsplash.com/photo-1758614312118-4f7cd900ab26?w=800",
+    "description": "Sugarcane is a long-duration cash crop requiring high water throughout its growth period."
+  },
+  {
+    "id": "mustard",
+    "name": "Mustard",
+    "nameHindi": "सरसों",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Apply sulfur for better oil content (20-30 kg/ha)"
+    ],
+    "expectedYield": "15-20 quintals per hectare",
+    "duration": "120-140 days",
+    "image": "https://images.unsplash.com/photo-1645842153813-af05e8104774?w=800",
+    "description": "Mustard is an important oilseed crop for winter season. It requires less irrigation."
+  },
+  {
+    "id": "pulses",
+    "name": "Pulses (Lentils)",
+    "nameHindi": "दालें (मसूर)",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Clay", "Black"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Use Rhizobium culture for seed treatment"
+    ],
+    "expectedYield": "12-18 quintals per hectare",
+    "duration": "110-130 days",
+    "image": "https://images.unsplash.com/photo-1612504258838-fbf14fe4437d?w=800",
+    "description": "Pulses are protein-rich crops that fix atmospheric nitrogen and improve soil health."
+  },
+  {
+    "id": "groundnut",
+    "name": "Groundnut",
+    "nameHindi": "मूंगफली",
+    "season": "Monsoon Season",
+    "soilType": ["Sandy", "Loamy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 25 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Apply gypsum (400-500 kg/ha)"
+    ],
+    "expectedYield": "25-35 quintals per hectare",
+    "duration": "100-130 days",
+    "image": "https://images.unsplash.com/photo-1719384530454-2f6284362911?w=800",
+    "description": "Groundnut is an important oilseed crop rich in protein and oil."
+  },
+  {
+    "id": "barley",
+    "name": "Barley",
+    "nameHindi": "जौ",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Clay"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 60-80 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Apply farmyard manure before sowing"
+    ],
+    "expectedYield": "35-45 quintals per hectare",
+    "duration": "120-140 days",
+    "image": "https://images.unsplash.com/photo-1629972988999-7e3a61d099df?w=800",
+    "description": "Barley is a versatile winter cereal crop used for food, feed, and brewing."
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "nameHindi": "टमाटर",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100-120 kg Nitrogen per hectare",
+      "Use 80 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Apply calcium and boron for fruit quality"
+    ],
+    "expectedYield": "300-500 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1631292171396-26a654f51c48?w=800",
+    "description": "Tomato is a highly profitable vegetable crop rich in vitamins and minerals."
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "nameHindi": "आलू",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 120 kg Nitrogen per hectare",
+      "Use 80 kg Phosphorus per hectare",
+      "Add 100 kg Potassium per hectare",
+      "Apply well-decomposed farmyard manure"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "90-110 days",
+    "image": "https://images.unsplash.com/photo-1764587492501-bf8b61c09792?w=800",
+    "description": "Potato is a major food crop and staple vegetable in India."
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "nameHindi": "प्याज",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare in splits",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Apply sulfur for better bulb formation"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1760627587724-65108a87c579?w=800",
+    "description": "Onion is an essential vegetable crop with high domestic consumption."
+  },
+  {
+    "id": "chickpea",
+    "name": "Chickpea",
+    "nameHindi": "चना",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Black", "Clay"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Treat seeds with Rhizobium culture"
+    ],
+    "expectedYield": "20-25 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1705925438840-86614d4f7155?w=800",
+    "description": "Chickpea is a high-protein pulse crop that fixes atmospheric nitrogen."
+  },
+  {
+    "id": "sunflower",
+    "name": "Sunflower",
+    "nameHindi": "सूरजमुखी",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 60-80 kg Nitrogen per hectare",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply boron for better seed setting"
+    ],
+    "expectedYield": "20-25 quintals per hectare",
+    "duration": "90-110 days",
+    "image": "https://images.unsplash.com/photo-1763431542929-a151b710f0a5?w=800",
+    "description": "Sunflower is an important oilseed crop with high oil content."
+  },
+  {
+    "id": "millet",
+    "name": "Millet (Pearl Millet)",
+    "nameHindi": "बाजरा",
+    "season": "Monsoon Season",
+    "soilType": ["Sandy", "Loamy", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Apply farmyard manure for better soil health"
+    ],
+    "expectedYield": "20-30 quintals per hectare",
+    "duration": "75-90 days",
+    "image": "https://images.unsplash.com/photo-1543244550-7d81da8f3d2e?w=800",
+    "description": "Pearl millet is a highly nutritious drought-resistant crop ideal for arid regions."
+  },
+  {
+    "id": "sorghum",
+    "name": "Sorghum",
+    "nameHindi": "ज्वार",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Black", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply zinc sulfate to prevent deficiency"
+    ],
+    "expectedYield": "30-40 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=800",
+    "description": "Sorghum is a drought-tolerant cereal crop suitable for rain-fed agriculture."
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "nameHindi": "पत्तागोभी",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 120 kg Nitrogen per hectare in splits",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Apply boron for better head formation"
+    ],
+    "expectedYield": "300-400 quintals per hectare",
+    "duration": "80-120 days",
+    "image": "https://images.unsplash.com/photo-1687112258086-178fc0958a85?w=800",
+    "description": "Cabbage is a cool-season vegetable crop rich in vitamins and minerals."
+  },
+  {
+    "id": "brinjal",
+    "name": "Brinjal (Eggplant)",
+    "nameHindi": "बैंगन",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare in splits",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Apply farmyard manure for better growth"
+    ],
+    "expectedYield": "250-350 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1659260180173-8d58b38648f8?w=800",
+    "description": "Brinjal is a popular warm-season vegetable crop that thrives in tropical climates."
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "nameHindi": "फूलगोभी",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 120 kg Nitrogen per hectare",
+      "Use 80 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Apply boron and molybdenum"
+    ],
+    "expectedYield": "250-350 quintals per hectare",
+    "duration": "80-100 days",
+    "image": "https://images.unsplash.com/photo-1568584711271-7c1f1ab88940?w=800",
+    "description": "Cauliflower is a nutritious winter vegetable requiring cool climate for curd formation."
+  },
+  {
+    "id": "okra",
+    "name": "Okra (Lady's Finger)",
+    "nameHindi": "भिंडी",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Spray micronutrients during flowering"
+    ],
+    "expectedYield": "100-150 quintals per hectare",
+    "duration": "50-60 days",
+    "image": "https://images.unsplash.com/photo-1626200419460-a1ce1b3e52e4?w=800",
+    "description": "Okra is a warm-season vegetable known for its nutritional value and quick harvest."
+  },
+  {
+    "id": "chilli",
+    "name": "Chilli",
+    "nameHindi": "मिर्च",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Apply calcium for fruit quality"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "150-180 days",
+    "image": "https://images.unsplash.com/photo-1583663848850-46af132dc08b?w=800",
+    "description": "Chilli is an important spice crop with high market value and export potential."
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "nameHindi": "लहसुन",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply sulfur for better bulb development"
+    ],
+    "expectedYield": "80-120 quintals per hectare",
+    "duration": "150-180 days",
+    "image": "https://images.unsplash.com/photo-1619321421672-8b4adda8b7be?w=800",
+    "description": "Garlic is a valuable spice crop with medicinal properties and good market demand."
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger",
+    "nameHindi": "अदरक",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Apply well-decomposed organic manure"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "240-270 days",
+    "image": "https://images.unsplash.com/photo-1649664104787-fc7247e0bae2?w=800",
+    "description": "Ginger is a high-value spice crop known for its culinary and medicinal uses."
+  },
+  {
+    "id": "turmeric",
+    "name": "Turmeric",
+    "nameHindi": "हल्दी",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Clay", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Apply farmyard manure abundantly"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "240-270 days",
+    "image": "https://images.unsplash.com/photo-1615485500704-8e990f9900f7?w=800",
+    "description": "Turmeric is a valuable spice with medicinal properties and good export potential."
+  },
+  {
+    "id": "coriander",
+    "name": "Coriander",
+    "nameHindi": "धनिया",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Clay"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Ensure good drainage"
+    ],
+    "expectedYield": "15-20 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=800",
+    "description": "Coriander is a popular spice and herb crop with dual-purpose use (leaves and seeds)."
+  },
+  {
+    "id": "cumin",
+    "name": "Cumin",
+    "nameHindi": "जीरा",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Clay"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 40 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Avoid waterlogging"
+    ],
+    "expectedYield": "8-12 quintals per hectare",
+    "duration": "100-120 days",
+    "image": "https://images.unsplash.com/photo-1596040033229-a0b3b46fe6d1?w=800",
+    "description": "Cumin is a highly aromatic spice crop with significant export value."
+  },
+  {
+    "id": "fenugreek",
+    "name": "Fenugreek",
+    "nameHindi": "मेथी",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Clay"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 40 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Use Rhizobium culture"
+    ],
+    "expectedYield": "20-25 quintals per hectare",
+    "duration": "120-140 days",
+    "image": "https://images.unsplash.com/photo-1631451095765-2c91616fc9e6?w=800",
+    "description": "Fenugreek is a multipurpose crop used as spice, vegetable, and medicinal herb."
+  },
+  {
+    "id": "green-peas",
+    "name": "Green Peas",
+    "nameHindi": "मटर",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Clay"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 25 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Inoculate with Rhizobium"
+    ],
+    "expectedYield": "80-100 quintals per hectare",
+    "duration": "90-110 days",
+    "image": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=800",
+    "description": "Green peas are protein-rich winter legumes with good market demand."
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "nameHindi": "गाजर",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Ensure deep, loose soil"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "90-110 days",
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=800",
+    "description": "Carrot is a nutritious root vegetable rich in beta-carotene and vitamin A."
+  },
+  {
+    "id": "radish",
+    "name": "Radish",
+    "nameHindi": "मूली",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Ensure good drainage"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "30-45 days",
+    "image": "https://images.unsplash.com/photo-1615485925763-b93084024294?w=800",
+    "description": "Radish is a quick-growing root vegetable ideal for short-duration cropping."
+  },
+  {
+    "id": "beetroot",
+    "name": "Beetroot",
+    "nameHindi": "चुकंदर",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Apply boron for better quality"
+    ],
+    "expectedYield": "200-250 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1570284613060-766c33850e00?w=800",
+    "description": "Beetroot is a nutritious root crop with health benefits and good market value."
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "nameHindi": "खीरा",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Apply organic manure"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "60-70 days",
+    "image": "https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=800",
+    "description": "Cucumber is a refreshing summer vegetable with high water content."
+  },
+  {
+    "id": "bottle-gourd",
+    "name": "Bottle Gourd",
+    "nameHindi": "लौकी",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply compost before planting"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1591814468648-dac0ba8f8430?w=800",
+    "description": "Bottle gourd is a nutritious summer vegetable with medicinal properties."
+  },
+  {
+    "id": "bitter-gourd",
+    "name": "Bitter Gourd",
+    "nameHindi": "करेला",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Apply well-rotted manure"
+    ],
+    "expectedYield": "100-150 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1606855969502-54a133f4f659?w=800",
+    "description": "Bitter gourd is a medicinal vegetable with antidiabetic properties."
+  },
+  {
+    "id": "ridge-gourd",
+    "name": "Ridge Gourd",
+    "nameHindi": "तोरी",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Ensure good drainage"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "80-100 days",
+    "image": "https://images.unsplash.com/photo-1606855969502-f8e72e2bc8c4?w=800",
+    "description": "Ridge gourd is a popular summer vegetable with high nutritional value."
+  },
+  {
+    "id": "pumpkin",
+    "name": "Pumpkin",
+    "nameHindi": "कद्दू",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Apply organic compost"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1569976710208-b52636b52cd1?w=800",
+    "description": "Pumpkin is a nutritious vegetable rich in vitamins and minerals."
+  },
+  {
+    "id": "watermelon",
+    "name": "Watermelon",
+    "nameHindi": "तरबूज",
+    "season": "Summer Season",
+    "soilType": ["Sandy", "Loamy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Apply potassium for fruit sweetness"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "80-100 days",
+    "image": "https://images.unsplash.com/photo-1589984662646-e7b2e4962f18?w=800",
+    "description": "Watermelon is a refreshing summer fruit with high market demand."
+  },
+  {
+    "id": "muskmelon",
+    "name": "Muskmelon",
+    "nameHindi": "खरबूजा",
+    "season": "Summer Season",
+    "soilType": ["Sandy", "Loamy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Ensure good drainage"
+    ],
+    "expectedYield": "150-250 quintals per hectare",
+    "duration": "80-100 days",
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=800",
+    "description": "Muskmelon is a sweet summer fruit with excellent flavor and aroma."
+  },
+  {
+    "id": "papaya",
+    "name": "Papaya",
+    "nameHindi": "पपीता",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 200 kg Nitrogen per year per plant",
+      "Use 100 kg Phosphorus per year",
+      "Add 200 kg Potassium per year",
+      "Apply fertilizers in monthly splits"
+    ],
+    "expectedYield": "400-600 quintals per hectare",
+    "duration": "9-12 months",
+    "image": "https://images.unsplash.com/photo-1617112848923-cc2234396a8d?w=800",
+    "description": "Papaya is a fast-growing tropical fruit with year-round production potential."
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "nameHindi": "केला",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Clay", "Alluvial"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 200 kg Nitrogen per hectare",
+      "Use 100 kg Phosphorus per hectare",
+      "Add 300 kg Potassium per hectare",
+      "Apply fertilizers in multiple splits"
+    ],
+    "expectedYield": "400-600 quintals per hectare",
+    "duration": "12-15 months",
+    "image": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=800",
+    "description": "Banana is a major fruit crop with high nutritional value and commercial importance."
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "nameHindi": "आम",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per tree per year",
+      "Use 50 kg Phosphorus per tree",
+      "Add 100 kg Potassium per tree",
+      "Apply fertilizers in 2-3 splits"
+    ],
+    "expectedYield": "100-150 quintals per hectare",
+    "duration": "Perennial (3-5 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1605027990121-cbae9d3b490b?w=800",
+    "description": "Mango is the king of fruits with high export value and domestic demand."
+  },
+  {
+    "id": "guava",
+    "name": "Guava",
+    "nameHindi": "अमरूद",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per tree per year",
+      "Use 40 kg Phosphorus per tree",
+      "Add 80 kg Potassium per tree",
+      "Apply fertilizers in 3-4 splits"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "Perennial (2-3 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1536511132770-e5058c7e8c46?w=800",
+    "description": "Guava is a nutritious fruit rich in vitamin C with year-round production."
+  },
+  {
+    "id": "pomegranate",
+    "name": "Pomegranate",
+    "nameHindi": "अनार",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per tree per year",
+      "Use 50 kg Phosphorus per tree",
+      "Add 100 kg Potassium per tree",
+      "Apply micronutrients for fruit quality"
+    ],
+    "expectedYield": "100-150 quintals per hectare",
+    "duration": "Perennial (2-3 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?w=800",
+    "description": "Pomegranate is a high-value fruit crop with excellent export potential."
+  },
+  {
+    "id": "grapes",
+    "name": "Grapes",
+    "nameHindi": "अंगूर",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Black"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 150 kg Nitrogen per hectare",
+      "Use 100 kg Phosphorus per hectare",
+      "Add 150 kg Potassium per hectare",
+      "Apply micronutrients through foliar spray"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "Perennial (2-3 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1599819177423-7e6791e9f17d?w=800",
+    "description": "Grapes are premium fruit crops with high export value and processing potential."
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "nameHindi": "नींबू",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per tree per year",
+      "Use 50 kg Phosphorus per tree",
+      "Add 100 kg Potassium per tree",
+      "Apply zinc and magnesium"
+    ],
+    "expectedYield": "100-150 quintals per hectare",
+    "duration": "Perennial (3-4 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1587486937736-e7c1c5e7f413?w=800",
+    "description": "Lemon is a citrus fruit with year-round demand and good market price."
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "nameHindi": "संतरा",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 120 kg Nitrogen per tree per year",
+      "Use 60 kg Phosphorus per tree",
+      "Add 120 kg Potassium per tree",
+      "Apply micronutrients for fruit quality"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "Perennial (3-4 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=800",
+    "description": "Orange is a popular citrus fruit rich in vitamin C with good market demand."
+  },
+  {
+    "id": "cashew",
+    "name": "Cashew",
+    "nameHindi": "काजू",
+    "season": "Monsoon Season",
+    "soilType": ["Laterite", "Red", "Sandy"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 50 kg Nitrogen per tree per year",
+      "Use 25 kg Phosphorus per tree",
+      "Add 50 kg Potassium per tree",
+      "Apply fertilizers in pre-monsoon"
+    ],
+    "expectedYield": "8-12 quintals per hectare",
+    "duration": "Perennial (3-5 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1585864652449-8e97d9a0e9db?w=800",
+    "description": "Cashew is a high-value nut crop with excellent export potential."
+  },
+  {
+    "id": "coconut",
+    "name": "Coconut",
+    "nameHindi": "नारियल",
+    "season": "Monsoon Season",
+    "soilType": ["Sandy", "Loamy", "Laterite"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per tree per year",
+      "Use 30 kg Phosphorus per tree",
+      "Add 120 kg Potassium per tree",
+      "Apply common salt for better yield"
+    ],
+    "expectedYield": "80-120 nuts per palm per year",
+    "duration": "Perennial (5-7 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1598511757337-fe2cafc31ba0?w=800",
+    "description": "Coconut is a multipurpose palm with various commercial products."
+  },
+  {
+    "id": "areca-nut",
+    "name": "Areca Nut",
+    "nameHindi": "सुपारी",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Laterite", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per palm per year",
+      "Use 50 kg Phosphorus per palm",
+      "Add 150 kg Potassium per palm",
+      "Apply fertilizers in 2-3 splits"
+    ],
+    "expectedYield": "20-30 quintals per hectare",
+    "duration": "Perennial (7-8 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=800",
+    "description": "Areca nut is a commercial crop with good market demand in India."
+  },
+  {
+    "id": "tea",
+    "name": "Tea",
+    "nameHindi": "चाय",
+    "season": "Monsoon Season",
+    "soilType": ["Laterite", "Mountain", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply in multiple splits throughout year"
+    ],
+    "expectedYield": "20-25 quintals per hectare",
+    "duration": "Perennial (4-5 years for plucking)",
+    "image": "https://images.unsplash.com/photo-1597318067818-bd2c2c6a5cbd?w=800",
+    "description": "Tea is a major plantation crop with high export value."
+  },
+  {
+    "id": "coffee",
+    "name": "Coffee",
+    "nameHindi": "कॉफी",
+    "season": "Monsoon Season",
+    "soilType": ["Laterite", "Mountain", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 100 kg Potassium per hectare",
+      "Apply in 2-3 splits"
+    ],
+    "expectedYield": "10-15 quintals per hectare",
+    "duration": "Perennial (3-4 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800",
+    "description": "Coffee is a premium plantation crop with excellent export market."
+  },
+  {
+    "id": "rubber",
+    "name": "Rubber",
+    "nameHindi": "रबर",
+    "season": "Monsoon Season",
+    "soilType": ["Laterite", "Loamy", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 80 kg Potassium per hectare",
+      "Apply magnesium for better yield"
+    ],
+    "expectedYield": "15-20 quintals per hectare",
+    "duration": "Perennial (6-7 years for tapping)",
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800",
+    "description": "Rubber is an industrial crop with consistent market demand."
+  },
+  {
+    "id": "jute",
+    "name": "Jute",
+    "nameHindi": "पटसन",
+    "season": "Monsoon Season",
+    "soilType": ["Alluvial", "Clay", "Loamy"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply fertilizers in 2 splits"
+    ],
+    "expectedYield": "25-30 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1583321665209-2c7cfcb1f41d?w=800",
+    "description": "Jute is an important fiber crop used for making gunny bags and textiles."
+  },
+  {
+    "id": "mesta",
+    "name": "Mesta",
+    "nameHindi": "मेस्ता",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Clay", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 30 kg Potassium per hectare",
+      "Ensure good drainage"
+    ],
+    "expectedYield": "20-25 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800",
+    "description": "Mesta is a fiber crop similar to jute used for making ropes and bags."
+  },
+  {
+    "id": "linseed",
+    "name": "Linseed (Flax)",
+    "nameHindi": "अलसी",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Clay", "Black"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 40 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Avoid waterlogging"
+    ],
+    "expectedYield": "10-15 quintals per hectare",
+    "duration": "120-140 days",
+    "image": "https://images.unsplash.com/photo-1592921870789-04563d55041c?w=800",
+    "description": "Linseed is an oilseed crop with industrial and nutritional importance."
+  },
+  {
+    "id": "niger",
+    "name": "Niger Seed",
+    "nameHindi": "रामतिल",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Red", "Black"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 40 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Minimal fertilizer requirement"
+    ],
+    "expectedYield": "8-12 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=800",
+    "description": "Niger is a minor oilseed crop grown in rain-fed conditions."
+  },
+  {
+    "id": "safflower",
+    "name": "Safflower",
+    "nameHindi": "कुसुम",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Black", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 30 kg Potassium per hectare",
+      "Drought tolerant crop"
+    ],
+    "expectedYield": "12-18 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1595073509847-2e05c5c75f82?w=800",
+    "description": "Safflower is an oilseed crop suitable for dry land farming."
+  },
+  {
+    "id": "castor",
+    "name": "Castor",
+    "nameHindi": "अरंडी",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Red", "Black"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 50 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Tolerant to poor soils"
+    ],
+    "expectedYield": "15-20 quintals per hectare",
+    "duration": "150-180 days",
+    "image": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=800",
+    "description": "Castor is an oilseed crop with industrial applications."
+  },
+  {
+    "id": "sesame",
+    "name": "Sesame",
+    "nameHindi": "तिल",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 40 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Drought tolerant crop"
+    ],
+    "expectedYield": "6-10 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1599446832461-2f7b86ecfe50?w=800",
+    "description": "Sesame is an ancient oilseed crop with high nutritional value."
+  },
+  {
+    "id": "pigeon-pea",
+    "name": "Pigeon Pea (Tur/Arhar)",
+    "nameHindi": "अरहर",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Black", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 25 kg Potassium per hectare",
+      "Inoculate with Rhizobium"
+    ],
+    "expectedYield": "15-20 quintals per hectare",
+    "duration": "150-180 days",
+    "image": "https://images.unsplash.com/photo-1615485500704-8e990f9900f7?w=800",
+    "description": "Pigeon pea is an important pulse crop with soil enrichment properties."
+  },
+  {
+    "id": "black-gram",
+    "name": "Black Gram (Urad)",
+    "nameHindi": "उड़द",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Clay", "Black"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Use Rhizobium culture"
+    ],
+    "expectedYield": "10-15 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800",
+    "description": "Black gram is a protein-rich pulse crop used in various cuisines."
+  },
+  {
+    "id": "green-gram",
+    "name": "Green Gram (Moong)",
+    "nameHindi": "मूंग",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Black"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Inoculate seeds with Rhizobium"
+    ],
+    "expectedYield": "12-16 quintals per hectare",
+    "duration": "60-75 days",
+    "image": "https://images.unsplash.com/photo-1603048675003-79ec8d2c1a47?w=800",
+    "description": "Green gram is a short-duration pulse crop with high nutritional value."
+  },
+  {
+    "id": "horse-gram",
+    "name": "Horse Gram (Kulthi)",
+    "nameHindi": "कुल्थी",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Red", "Sandy"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 15 kg Potassium per hectare",
+      "Minimal input requirement"
+    ],
+    "expectedYield": "8-12 quintals per hectare",
+    "duration": "120-140 days",
+    "image": "https://images.unsplash.com/photo-1555484174-e833c57b869d?w=800",
+    "description": "Horse gram is a drought-tolerant pulse with medicinal properties."
+  },
+  {
+    "id": "moth-bean",
+    "name": "Moth Bean",
+    "nameHindi": "मोठ",
+    "season": "Monsoon Season",
+    "soilType": ["Sandy", "Loamy", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 15 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 15 kg Potassium per hectare",
+      "Drought resistant crop"
+    ],
+    "expectedYield": "6-10 quintals per hectare",
+    "duration": "75-90 days",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
+    "description": "Moth bean is a drought-resistant pulse suitable for arid regions."
+  },
+  {
+    "id": "cow-pea",
+    "name": "Cowpea (Lobia)",
+    "nameHindi": "लोबिया",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Inoculate with Rhizobium"
+    ],
+    "expectedYield": "12-18 quintals per hectare",
+    "duration": "75-90 days",
+    "image": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=800",
+    "description": "Cowpea is a versatile pulse crop used as vegetable and grain."
+  },
+  {
+    "id": "field-pea",
+    "name": "Field Pea",
+    "nameHindi": "मटर (खेती)",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Clay", "Black"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 30 kg Potassium per hectare",
+      "Use Rhizobium inoculant"
+    ],
+    "expectedYield": "15-20 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=800",
+    "description": "Field pea is a winter pulse crop with good protein content."
+  },
+  {
+    "id": "bengal-gram",
+    "name": "Bengal Gram (Chana)",
+    "nameHindi": "चना (देसी)",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Black", "Clay"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Seed treatment with Rhizobium"
+    ],
+    "expectedYield": "18-22 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1705925438840-86614d4f7155?w=800",
+    "description": "Bengal gram is a major pulse crop with high protein and market value."
+  },
+  {
+    "id": "kidney-bean",
+    "name": "Kidney Bean (Rajma)",
+    "nameHindi": "राजमा",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Mountain", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 25 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 25 kg Potassium per hectare",
+      "Inoculate with Rhizobium"
+    ],
+    "expectedYield": "15-20 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1515543904379-3d0e2d4155d1?w=800",
+    "description": "Kidney bean is a high-protein pulse popular in hilly regions."
+  },
+  {
+    "id": "soyabean-green",
+    "name": "Soybean (Vegetable)",
+    "nameHindi": "हरी सोयाबीन",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Black", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 25 kg Nitrogen per hectare",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Use Rhizobium culture"
+    ],
+    "expectedYield": "80-100 quintals per hectare",
+    "duration": "75-90 days",
+    "image": "https://images.unsplash.com/photo-1719846923269-6fdf75444cb8?w=800",
+    "description": "Green soybean is harvested young and used as vegetable."
+  },
+  {
+    "id": "asparagus",
+    "name": "Asparagus",
+    "nameHindi": "शतावरी",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 60 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Apply organic matter"
+    ],
+    "expectedYield": "50-80 quintals per hectare",
+    "duration": "Perennial (3 years for harvest)",
+    "image": "https://images.unsplash.com/photo-1528826007177-7d8e4fbd393e?w=800",
+    "description": "Asparagus is a high-value vegetable crop with medicinal properties."
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "nameHindi": "पालक",
+    "season": "Winter Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 40 kg Potassium per hectare",
+      "Apply in multiple splits"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "30-40 days",
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=800",
+    "description": "Spinach is a leafy vegetable rich in iron and vitamins."
+  },
+  {
+    "id": "amaranth",
+    "name": "Amaranth (Leafy)",
+    "nameHindi": "चौलाई",
+    "season": "Summer Season",
+    "soilType": ["Loamy", "Sandy", "Alluvial"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 30 kg Potassium per hectare",
+      "Quick growing crop"
+    ],
+    "expectedYield": "100-150 quintals per hectare",
+    "duration": "30-40 days",
+    "image": "https://images.unsplash.com/photo-1562059392-096320bccc7e?w=800",
+    "description": "Amaranth is a nutritious leafy vegetable suitable for summer."
+  },
+  {
+    "id": "cluster-bean",
+    "name": "Cluster Bean (Guar)",
+    "nameHindi": "ग्वार",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 20 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 20 kg Potassium per hectare",
+      "Drought tolerant crop"
+    ],
+    "expectedYield": "100-150 quintals per hectare",
+    "duration": "90-120 days",
+    "image": "https://images.unsplash.com/photo-1591814468648-dac0ba8f8430?w=800",
+    "description": "Cluster bean is a drought-tolerant vegetable with industrial uses."
+  },
+  {
+    "id": "drumstick",
+    "name": "Drumstick (Moringa)",
+    "nameHindi": "सहजन",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Low",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per tree per year",
+      "Use 30 kg Phosphorus per tree",
+      "Add 60 kg Potassium per tree",
+      "Minimal fertilizer requirement"
+    ],
+    "expectedYield": "100-150 quintals per hectare",
+    "duration": "Perennial (6-8 months for pods)",
+    "image": "https://images.unsplash.com/photo-1591814468648-dac0ba8f8430?w=800",
+    "description": "Drumstick is a nutritious vegetable tree with multiple health benefits."
+  },
+  {
+    "id": "sweet-potato",
+    "name": "Sweet Potato",
+    "nameHindi": "शकरकंद",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 80 kg Potassium per hectare",
+      "Potassium enhances tuber quality"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "120-150 days",
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=800",
+    "description": "Sweet potato is a nutritious tuber crop rich in carbohydrates and vitamins."
+  },
+  {
+    "id": "tapioca",
+    "name": "Tapioca (Cassava)",
+    "nameHindi": "टैपिओका",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 100 kg Potassium per hectare",
+      "Apply fertilizers in 2-3 splits"
+    ],
+    "expectedYield": "300-400 quintals per hectare",
+    "duration": "8-10 months",
+    "image": "https://images.unsplash.com/photo-1590155876949-9ae6e9fe5809?w=800",
+    "description": "Tapioca is a starchy tuber crop used for food and industrial starch production."
+  },
+  {
+    "id": "yam",
+    "name": "Yam",
+    "nameHindi": "जिमीकंद",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 100 kg Potassium per hectare",
+      "Apply organic manure"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "8-10 months",
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=800",
+    "description": "Yam is a tuber crop cultivated in tropical regions with good nutritional value."
+  },
+  {
+    "id": "taro",
+    "name": "Taro (Colocasia)",
+    "nameHindi": "अरबी",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Clay", "Alluvial"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 80 kg Nitrogen per hectare",
+      "Use 40 kg Phosphorus per hectare",
+      "Add 80 kg Potassium per hectare",
+      "Requires moist soil"
+    ],
+    "expectedYield": "150-200 quintals per hectare",
+    "duration": "180-210 days",
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=800",
+    "description": "Taro is a tuber crop grown in wet conditions with edible leaves and corms."
+  },
+  {
+    "id": "elephant-foot-yam",
+    "name": "Elephant Foot Yam (Suran)",
+    "nameHindi": "सूरन",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Sandy", "Red"],
+    "waterRequirement": "Medium",
+    "fertilizerTips": [
+      "Apply 100 kg Nitrogen per hectare",
+      "Use 50 kg Phosphorus per hectare",
+      "Add 100 kg Potassium per hectare",
+      "Apply farmyard manure"
+    ],
+    "expectedYield": "200-300 quintals per hectare",
+    "duration": "210-240 days",
+    "image": "https://images.unsplash.com/photo-1590155876949-9ae6e9fe5809?w=800",
+    "description": "Elephant foot yam is a high-yielding tuber crop with good market value."
+  },
+  {
+    "id": "vanilla",
+    "name": "Vanilla",
+    "nameHindi": "वनीला",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Red", "Laterite"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply organic manure regularly",
+      "Use 50 kg Nitrogen per hectare",
+      "Add 30 kg Phosphorus per hectare",
+      "Requires shade and support"
+    ],
+    "expectedYield": "3-5 quintals per hectare",
+    "duration": "Perennial (3 years for flowering)",
+    "image": "https://images.unsplash.com/photo-1623428454614-abaf00244e52?w=800",
+    "description": "Vanilla is a high-value spice crop requiring specific growing conditions."
+  },
+  {
+    "id": "cardamom",
+    "name": "Cardamom",
+    "nameHindi": "इलायची",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Mountain", "Laterite"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per hectare",
+      "Use 30 kg Phosphorus per hectare",
+      "Add 60 kg Potassium per hectare",
+      "Requires shade and organic matter"
+    ],
+    "expectedYield": "2-3 quintals per hectare",
+    "duration": "Perennial (3 years for harvest)",
+    "image": "https://images.unsplash.com/photo-1596040033229-a0b3b46fe6d1?w=800",
+    "description": "Cardamom is a premium spice crop with high export value."
+  },
+  {
+    "id": "black-pepper",
+    "name": "Black Pepper",
+    "nameHindi": "काली मिर्च",
+    "season": "Monsoon Season",
+    "soilType": ["Loamy", "Laterite", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 50 kg Nitrogen per vine per year",
+      "Use 25 kg Phosphorus per vine",
+      "Add 100 kg Potassium per vine",
+      "Requires support trees"
+    ],
+    "expectedYield": "2-3 kg per vine",
+    "duration": "Perennial (3-4 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1596040033229-a0b3b46fe6d1?w=800",
+    "description": "Black pepper is the king of spices with significant commercial value."
+  },
+  {
+    "id": "clove",
+    "name": "Clove",
+    "nameHindi": "लौंग",
+    "season": "Monsoon Season",
+    "soilType": ["Laterite", "Loamy", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 50 kg Nitrogen per tree per year",
+      "Use 25 kg Phosphorus per tree",
+      "Add 50 kg Potassium per tree",
+      "Requires humid tropical climate"
+    ],
+    "expectedYield": "3-5 kg per tree",
+    "duration": "Perennial (6-7 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1596040033229-a0b3b46fe6d1?w=800",
+    "description": "Clove is a valuable spice crop with medicinal and culinary uses."
+  },
+  {
+    "id": "nutmeg",
+    "name": "Nutmeg",
+    "nameHindi": "जायफल",
+    "season": "Monsoon Season",
+    "soilType": ["Laterite", "Loamy", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 60 kg Nitrogen per tree per year",
+      "Use 30 kg Phosphorus per tree",
+      "Add 60 kg Potassium per tree",
+      "Requires tropical humid climate"
+    ],
+    "expectedYield": "3-5 kg per tree",
+    "duration": "Perennial (7-9 years for bearing)",
+    "image": "https://images.unsplash.com/photo-1596040033229-a0b3b46fe6d1?w=800",
+    "description": "Nutmeg is a premium spice with both kernel and mace having commercial value."
+  },
+  {
+    "id": "cinnamon",
+    "name": "Cinnamon",
+    "nameHindi": "दालचीनी",
+    "season": "Monsoon Season",
+    "soilType": ["Laterite", "Loamy", "Red"],
+    "waterRequirement": "High",
+    "fertilizerTips": [
+      "Apply 50 kg Nitrogen per hectare",
+      "Use 25 kg Phosphorus per hectare",
+      "Add 50 kg Potassium per hectare",
+      "Requires tropical climate"
+    ],
+    "expectedYield": "8-10 quintals per hectare",
+    "duration": "Perennial (2-3 years for harvest)",
+    "image": "https://images.unsplash.com/photo-1596040033229-a0b3b46fe6d1?w=800",
+    "description": "Cinnamon is an aromatic spice obtained from bark with high market value."
+  }
+]
